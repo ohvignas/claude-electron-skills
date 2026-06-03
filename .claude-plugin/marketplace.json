@@ -1,0 +1,20 @@
+{
+  "name": "claude-electron-skills",
+  "owner": {
+    "name": "Antoine Vigneau",
+    "email": "contact@illith.com"
+  },
+  "metadata": {
+    "description": "Electron 42 reference skills and workflow commands for Claude Code.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "electron",
+      "source": "./",
+      "description": "14 Electron v42 reference skills from the official docs + 8 workflow commands (create-app, add-ipc, add-feature, doctor, security-audit, review, package, explain).",
+      "category": "documentation",
+      "keywords": ["electron", "desktop", "documentation", "reference"]
+    }
+  ]
+}

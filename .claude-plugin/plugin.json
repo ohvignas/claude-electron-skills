@@ -1,0 +1,29 @@
+{
+  "name": "electron",
+  "displayName": "Electron Docs",
+  "version": "0.2.0",
+  "description": "Comprehensive Electron (v42) reference skills sourced from the official electronjs.org docs: process model & IPC, security, performance, app lifecycle, windows, webContents & navigation, native UI, system integration, networking & protocol, crash diagnostics, native node modules, distribution & code signing, testing & debugging.",
+  "author": {
+    "name": "Antoine Vigneau",
+    "email": "contact@illith.com"
+  },
+  "homepage": "https://www.electronjs.org/docs/latest",
+  "repository": "https://github.com/ohvignas/claude-electron-skills",
+  "license": "MIT",
+  "keywords": [
+    "electron",
+    "desktop",
+    "ipc",
+    "browserwindow",
+    "contextbridge",
+    "security",
+    "csp",
+    "preload",
+    "packaging",
+    "code-signing",
+    "electron-builder",
+    "electron-forge",
+    "autoupdater",
+    "native-modules"
+  ]
+}
